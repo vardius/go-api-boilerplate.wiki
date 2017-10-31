@@ -1,6 +1,11 @@
 # Prerequisites
 In order to run this project you need to have Docker > 1.17.05 installed for building the production image.
 
+#Instalation
+```bash
+git clone git@github.com:vardius/go-api-boilerplate.git
+```
+
 # Configuration
 Create your local `.env` file from `dist.env` files.
 
