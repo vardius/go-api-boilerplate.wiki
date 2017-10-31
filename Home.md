@@ -1,7 +1,7 @@
 # Prerequisites
 In order to run this project you need to have Docker > 1.17.05 installed for building the production image.
 
-#Instalation
+# Instalation
 ```bash
 git clone git@github.com:vardius/go-api-boilerplate.git
 ```
