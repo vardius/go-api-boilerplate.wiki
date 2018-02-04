@@ -9,7 +9,7 @@ $> make all-build
 ```
 **Build single binary**
 ```sh
-$> make build-server
+$> make build-apiserver
 ```
 ## Run
 Run container(s) on port configured in `.env`
@@ -20,7 +20,7 @@ $> make all-run
 ```
 **Run single binary**
 ```sh
-$> make build-run
+$> make run-apiserver
 ```
 ## Release
 build, tag and push the container(s)
@@ -31,7 +31,7 @@ $> make all-release
 ```
 **Release single binary**
 ```sh
-$> make release-server
+$> make release-apiserver
 ```
 # Makefile
 Available commands:
