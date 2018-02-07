@@ -17,4 +17,4 @@ services:
     privileged: true
 ```
 
-If you want to debug other binary just edit the [docker-compose.yml](https://github.com/vardius/go-api-boilerplate/blob/master/docker-compose.yml) file and expose other service on the debugger port. **Remember only one service can be exposed on that port at the same time**.
+If you want to debug other binary just edit the [docker-compose.yml](https://github.com/vardius/go-api-boilerplate/blob/master/docker-compose.yml) file and expose other service on the debugger port. **Remember only one service can be exposed on that port at the same time**. Then update [debugger config](https://github.com/vardius/go-api-boilerplate/blob/master/.vscode/launch.json) and let the VS Code know which service to debug.
