@@ -1,0 +1,1 @@
+For details please visit [GoDoc](https://godoc.org/github.com/vardius/go-api-boilerplate/pkg/os/shutdown)
