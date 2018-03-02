@@ -26,7 +26,7 @@ Repository holds two top-level directories, `pkg` and `cmd`.
   ├── /.vscode/            # Visual Studio Code remote debugging setttings
   ├── /nginx/              # Nginx docker container configuration
   ├── /cmd/                # Binaries
-  │   ├── /userserver/     # User domain server binary
+  │   ├── /userserver/     # User service server binary
   │   │   └── /main.go     # User domain grpc server
   │   │   └── /.env        # Binary environment configuration
   │   ├── /apiserver/      # API Server binary
@@ -34,10 +34,12 @@ Repository holds two top-level directories, `pkg` and `cmd`.
   │   │   └── /.env        # Binary environment configuration
   │   ├── /...             # etc.
   ├── /internal/           # Internal libraries
-  │   ├── /user/           # etc.
-  │   │   ├── /userserver/ # User domain server implementation
-  │   │   ├── /userclient/ # User domain client implementation
+  │   ├── /user/           # User bounded context
+  │   │   ├── /domain/     # User domain
+  │   │   ├── /server/     # User server implementation
+  │   │   ├── /client/     # User client implementation
   ├── /pkg/                # Libraries
+  │   ├── /proto/          # Package proto is a generated protocol buffer package.
   │   ├── /auth/           # Authorization tools
   │   ├── /domain/         # Domain libraries
   │   ├── /http/           # Http utils
@@ -47,5 +49,4 @@ Repository holds two top-level directories, `pkg` and `cmd`.
   ├── Dockerfile           # Docker image for production
   ├── Makefile             # Commands for building a Docker image for production and deployment
   ├── .env                 # Project environment configuration
-  └── bootstart.sh         # Configuration script for docker containers
 ```
