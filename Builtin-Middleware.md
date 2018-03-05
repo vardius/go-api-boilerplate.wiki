@@ -10,7 +10,7 @@ For use example please check [cmd/server/main.go](https://github.com/vardius/go-
 - [auth.Bearer](https://github.com/vardius/go-api-boilerplate/blob/master/pkg/auth/token.go#L16) If auth token within authorization header provided adds **identity** to context
 - [auth.Query](https://github.com/vardius/go-api-boilerplate/blob/master/pkg/auth/token.go#L51) If auth token within query parameter provided adds **identity** to context
 - [auth.Cookie](https://github.com/vardius/go-api-boilerplate/blob/master/pkg/auth/token.go#L74) If auth token within cookie provided adds **identity** to context
-- [recover.WrapHandler](https://github.com/vardius/go-api-boilerplate/blob/master/pkg/http/recover/panic_recover.go#L27) Recovers from panic
+- [calm.RecoverHandler](https://github.com/vardius/go-api-boilerplate/blob/master/pkg/calm/panic_recover.go#L27) Recovers from panic
 
 # Per route
 - [auth.Firewall](https://github.com/vardius/go-api-boilerplate/blob/master/pkg/auth/firewall.go#L12) Restricts given route for users with given role
