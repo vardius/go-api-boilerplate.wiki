@@ -1,5 +1,5 @@
 All middleware listed can be used as global or per route. Given division is just an example possible setup.
-For use example please check [cmd/apiserver/main.go](https://github.com/vardius/go-api-boilerplate/blob/master/cmd/server/main.go).
+For use example please check [cmd/apiserver/main.go](https://github.com/vardius/go-api-boilerplate/blob/master/cmd/apiserver/main.go).
 
 # For global use
 - [logger.LogRequest](https://github.com/vardius/go-api-boilerplate/blob/master/pkg/log/http.go#L9) Log request info
