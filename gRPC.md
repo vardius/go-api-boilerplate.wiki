@@ -5,9 +5,9 @@ From the root directory run:
 ```bash
 $ cd pkg/proto && protoc --go_out=plugins=grpc:. domain.proto
 ```
-Running this command generates the following file in the `rpc/domain` directory:
+Running this command generates the following file in the `pkg/proto/domain` directory:
 
-* service.pb.go
+* domain.pb.go
 
 This contains:
 
