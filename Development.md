@@ -2,13 +2,13 @@ To setup development environment simply run [docker-compose](https://docs.docker
 
 You can debug your program with [Delve](https://github.com/derekparker/delve) which is a debugger for the Go programming language running on port **2345**. Repository includes [VS Code](https://code.visualstudio.com/) settings to enable [remote dubbuging](https://github.com/Microsoft/vscode-go/wiki/Debugging-Go-code-using-VS-Code) within docker containers.
 
-By default `apiserver` binary is set up for debugging.
+By default `proxy` binary is set up for debugging.
 ```yaml
 version: '3.3'
 services:
-  apiserver:
+  proxy:
     image: golang:latest
-    container_name: apiserver
+    container_name: proxy
     expose:
       - "${SERVER_PORT}"
     ports:
