@@ -3,9 +3,9 @@ Next we need to generate the gRPC client and server interfaces from our .proto s
 
 From the root directory run:
 ```bash
-$ cd pkg/proto && protoc --go_out=plugins=grpc:. domain.proto
+$ cd pkg/common/proto && protoc --go_out=plugins=grpc:. domain.proto
 ```
-Running this command generates the following file in the `pkg/proto/domain` directory:
+Running this command generates the following file in the `pkg/common/proto/domain` directory:
 
 * domain.pb.go
 
