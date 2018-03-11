@@ -3,14 +3,14 @@ Next we need to generate the gRPC client and server interfaces from our .proto s
 
 From the root directory run:
 ```bash
-$ cd pkg/common/proto && protoc --go_out=plugins=grpc:. domain.proto
+$ cd pkg/user/interfaces/proto && protoc --go_out=plugins=grpc:. user.proto
 ```
-Running this command generates the following file in the `pkg/common/proto/domain` directory:
+Running this command generates the following file in the `pkg/user/interfaces/proto/user` directory:
 
-* domain.pb.go
+* user.pb.go
 
 This contains:
 
 All the protocol buffer code to populate, serialize, and retrieve our request and response message types
-An interface type (or stub) for clients to call with the methods defined in the Domain service.
-An interface type for servers to implement, also with the methods defined in the Domain service.
+An interface type (or stub) for clients to call with the methods defined in the services.
+An interface type for servers to implement, also with the methods defined in the services.
