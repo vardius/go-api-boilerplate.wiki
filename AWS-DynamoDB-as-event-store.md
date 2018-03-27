@@ -1,4 +1,4 @@
-To use AWS DynamoDB event store we need to add [localstack container](https://github.com/localstack/localstack). This way we can use a fully functional local AWS cloud stack.
+To use [AWS DynamoDB](https://aws.amazon.com/dynamodb/) event store we need to add [localstack container](https://github.com/localstack/localstack). This way we can use a fully functional local AWS cloud stack.
 
 ### docker-compose.yml
 
@@ -30,7 +30,7 @@ Next thing we have to set up is env variables.
 + AWS_ENDPOINT=http://localhost:4569
 ```
 
-Finally we can switch memory event store to DynamoDB one as follow:
+Finally we can switch memory event store to [DynamoDB](https://aws.amazon.com/dynamodb/) one as follow:
 
 ### cmd/user/main.go
 ```diff
