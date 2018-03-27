@@ -6,6 +6,7 @@ To use AWS DynamoDB event store we need to add [localstack container](https://gi
 version: '3.3'
 services:
   proxy:
+    depends_on:
 +    - localstack
 
 + localstack:
