@@ -21,7 +21,7 @@ services:
 +     - back_tier
 ```
 
-Next thing we have to set up is env variables.
+Next thing we have to do is setup env variables.
 
 ### cmd/user/dist.env
 
