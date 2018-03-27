@@ -25,7 +25,7 @@ Next thing we have to set up is env variables.
 
 ### cmd/user/dist.env
 
-```
+```diff
 + AWS_REGION=us-east-1
 + AWS_ENDPOINT=http://localhost:4569
 ```
