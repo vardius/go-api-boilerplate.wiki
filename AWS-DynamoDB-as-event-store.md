@@ -1,3 +1,5 @@
+# TODO: Update for new kubernetes stack
+
 To use [AWS DynamoDB](https://aws.amazon.com/dynamodb/) event store we need to add [localstack container](https://github.com/localstack/localstack). This way we can use a fully functional local AWS cloud stack.
 
 ### docker-compose.yml
