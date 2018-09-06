@@ -1,20 +1,17 @@
-To setup development environment simply run [docker-compose](https://docs.docker.com/compose/gettingstarted/) command. The containers will be set up for each binaries and other services required for application to run.
+# Makefile
 
-You can debug your program with [Delve](https://github.com/derekparker/delve) which is a debugger for the Go programming language running on port **2345**. Repository includes [VS Code](https://code.visualstudio.com/) settings to enable [remote dubbuging](https://github.com/Microsoft/vscode-go/wiki/Debugging-Go-code-using-VS-Code) within docker containers.
-
-By default `proxy` binary is set up for debugging.
-```yaml
-version: '3.3'
-services:
-  proxy:
-    image: golang:latest
-    container_name: proxy
-    expose:
-      - "${SERVER_PORT}"
-    ports:
-      - "2345:2345"
-    command: sh dev.sh
-    privileged: true
+```bash
+➜  go-api-boilerplate git:(master) ✗ make help
+version                        Show version
+key                            [HTTP] Generate key
+cert                           [HTTP] Generate self signed certificate
+docker-build                   [DOCKER] Build given container. Example: `make docker-build BIN=user`
+docker-run                     [DOCKER] Run container on given port. Example: `make docker-run BIN=user PORT=3000`
+docker-stop                    [DOCKER] Stop docker container. Example: `make docker-stop BIN=user`
+docker-rm                      [DOCKER] Stop and then remove docker container. Example: `make docker-rm BIN=user`
+docker-publish                 [DOCKER] Docker publish. Example: `make docker-publish BIN=user REGISTRY=https://your-registry.com`
+docker-tag                     [DOCKER] Tag current container. Example: `make docker-tag BIN=user REGISTRY=https://your-registry.com`
+docker-release                 [DOCKER] Docker release - build, tag and push the container. Example: `make docker-release BIN=user REGISTRY=https://your-registry.com`
+kubernetes-create              [KUBERNETES] Create kubernetes deployment. Example: `make kubernetes-create BIN=user`
+aws-repo-login                 [HELPER] login to AWS-ECR
 ```
-
-If you want to debug other binary just edit the [docker-compose.yml](https://github.com/vardius/go-api-boilerplate/blob/master/docker-compose.yml) file and expose other service on the debugger port. **Remember only one service can be exposed on that port at the same time**. Then update [debugger config](https://github.com/vardius/go-api-boilerplate/blob/master/.vscode/launch.json) and let the VS Code know which service to debug. **Remember** to move `privileged: true` to given service as well, otherwise *docker-compose* will not be able to run `sh dev.sh` command.
