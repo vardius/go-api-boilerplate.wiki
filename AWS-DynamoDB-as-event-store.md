@@ -71,8 +71,8 @@ package main
 
 import (
 +	"github.com/aws/aws-sdk-go/aws"
--	"github.com/vardius/go-api-boilerplate/pkg/common/infrastructure/eventstore/memory"
-+	"github.com/vardius/go-api-boilerplate/pkg/common/infrastructure/eventstore/dynamodb"
+-	"github.com/vardius/go-api-boilerplate/pkg/eventstore/memory"
++	"github.com/vardius/go-api-boilerplate/pkg/eventstore/dynamodb"
 )
 
 type config struct {
