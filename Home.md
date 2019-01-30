@@ -12,9 +12,9 @@ Remember to change all imports from `github.com/vardius/go-api-boilerplate/*` to
 # Repository structure
 Repository holds three top-level directories, `pkg` and `cmd`.
 
-`pkg` contains directories for each of bounded context.
+`pkg` contains common shared code base.
 
-`cmd` contains directories for each of binaries.
+`cmd` contains directories for each of binaries and bounded context.
 
 `helm` contains helm charts for kubernetes deployments.
 
