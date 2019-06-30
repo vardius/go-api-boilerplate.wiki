@@ -14,3 +14,4 @@ Welcome to the go-api-boilerplate wiki!
 - [4. Guides](#https://github.com/vardius/go-api-boilerplate/wiki/4.-Guides)
   - [4.1. Authentication](#https://github.com/vardius/go-api-boilerplate/wiki/4.1.-Authentication)
   - [4.2. Changing Event Store](#https://github.com/vardius/go-api-boilerplate/wiki/4.2.-Changing-Event-Store)
+  - [4.3. Migrations](#https://github.com/vardius/go-api-boilerplate/wiki/4.3.-Migrations)
