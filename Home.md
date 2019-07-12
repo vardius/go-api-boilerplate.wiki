@@ -4,7 +4,7 @@ The main purpose of this project is to provide boilerplate project setup using u
 
 This is mono-repository of many services such as authentication or user domain. Each service has it own code base with exception of shared packages to simplify things for this boilerplate. Services communicate witch each other using gRPC. Each service might expose HTTP API for external communication or/and gRPC.
 
-This project setup should reduce the time spent on environment configuration for the whole kubernetes cluster and/or each of micro-service. Extracting each of services to own repository or keeping it as mono-repo should be a matter of preference.
+This project setup should reduce the time spent on environment configuration for the whole kubernetes cluster and/or each of microservice. Extracting each of services to own repository or keeping it as mono-repo should be a matter of preference.
 
 - [1. Getting Started](https://github.com/vardius/go-api-boilerplate/wiki/1.-Getting-Started)
   - [1.1. Prerequisites](https://github.com/vardius/go-api-boilerplate/wiki/1.1.-Prerequisites)
